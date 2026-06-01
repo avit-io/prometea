@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260">
+
+  <!-- ── CRESTA ────────────────────────────────────────────────────── -->
+
+  <!-- punta sinistra: ℳ -->
+  <polygon points="65,133 88,133 68,52" fill="#2471A3"/>
+
+  <!-- punta centrale: τ — la più alta -->
+  <polygon points="89,128 111,128 100,18" fill="#5DADE2"/>
+
+  <!-- punta destra: ⊢ -->
+  <polygon points="112,133 135,133 132,52" fill="#2471A3"/>
+
+  <!-- simboli nelle punte -->
+  <text x="74"  y="104" text-anchor="middle"
+        font-family="Georgia,'Times New Roman',serif"
+        font-size="14" font-weight="bold" fill="#EBF5FB">ℳ</text>
+  <text x="100" y="88"  text-anchor="middle"
+        font-family="Georgia,'Times New Roman',serif"
+        font-size="16" font-weight="bold" fill="#EBF5FB">τ</text>
+  <text x="126" y="104" text-anchor="middle"
+        font-family="Georgia,'Times New Roman',serif"
+        font-size="13" font-weight="bold" fill="#EBF5FB">⊢</text>
+
+  <!-- ── TESTA ─────────────────────────────────────────────────────── -->
+  <circle cx="100" cy="143" r="28" fill="#1A5276"/>
+
+  <!-- bargigli -->
+  <ellipse cx="108" cy="159" rx="7" ry="11" fill="#154360"/>
+
+  <!-- occhio — quasi nascosto dalla cresta -->
+  <circle cx="89" cy="134" r="5"  fill="#0D1B2A"/>
+  <circle cx="88" cy="133" r="2"  fill="#FFFFFF"/>
+
+  <!-- becco -->
+  <polygon points="113,137 129,143 113,149" fill="#D07800"/>
+
+  <!-- ── CORPO ──────────────────────────────────────────────────────── -->
+  <polygon points="55,160 145,160 150,215 50,215" fill="#1A5276"/>
+
+  <!-- dettaglio ala -->
+  <polygon points="68,168 132,168 136,207 64,207" fill="#154360"/>
+
+  <!-- ── ZAMPE ──────────────────────────────────────────────────────── -->
+  <rect x="76"  y="215" width="13" height="20" rx="2" fill="#D07800"/>
+  <rect x="111" y="215" width="13" height="20" rx="2" fill="#D07800"/>
+
+  <!-- ── PIEDI ──────────────────────────────────────────────────────── -->
+  <line x1="65" y1="234" x2="89"  y2="234" stroke="#D07800" stroke-width="4" stroke-linecap="round"/>
+  <line x1="76" y1="234" x2="71"  y2="242" stroke="#D07800" stroke-width="3" stroke-linecap="round"/>
+  <line x1="111" y1="234" x2="135" y2="234" stroke="#D07800" stroke-width="4" stroke-linecap="round"/>
+  <line x1="124" y1="234" x2="129" y2="242" stroke="#D07800" stroke-width="3" stroke-linecap="round"/>
+
+</svg>

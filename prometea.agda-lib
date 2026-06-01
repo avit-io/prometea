@@ -1,0 +1,3 @@
+name: prometea
+include: .
+depend: standard-library
