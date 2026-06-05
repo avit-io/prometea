@@ -1,3 +1,5 @@
+{-# OPTIONS --safe --without-K #-}
+
 module Prometea.Core where
 
 open import Data.List    using (List)
